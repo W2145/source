@@ -1,0 +1,72 @@
+.book-card{
+    background-color: #ffff;
+    border: 1px solid #cccc;
+    border-radius: 8px;
+    padding: 15px;
+    text-align: left;
+    color: #222222;
+
+}
+.book-image {
+    width: 100%;
+    height: 180px;
+    object-fit: cover; /*makes it so it doesnt look stretched*/
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+.book-image{
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+.book-title{
+    font-size: 16px;
+    font-weight: bold;
+    color: #111;
+    margin: 0 0 8px 0;
+}
+
+
+
+
+
+.book-author {
+    font-size: 14px;
+    font-weight: normal;
+    color: #444;
+    margin: 4px 0;
+}
+
+.book-description .book-card p{
+    font-size: 14px;
+    color: #555;
+    margin: 4px 0;
+}
+
+.borrow-button{
+    width: 100%;
+    margin-top: 12px;
+    padding: 9px;
+    background-color: #2563eb;
+    color : #ffff;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer; /* makes the pointer mouse turn into the hand */
+}
+
+.borrow-button p {
+    margin: 0;
+    color: #fff;
+    font-size: 14px;
+}
+
+
+
+.borrow-button:hover{
+    background-color: #1d4ed8;
+}
