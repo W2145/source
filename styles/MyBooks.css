@@ -1,0 +1,58 @@
+.my-books-page {
+    padding: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.my-books-page h2 {
+    color: #333333;
+    margin-bottom: 5px;
+
+}
+
+.welcome-sub{
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.loading-text, .empty-text {
+    color: #777;
+    font-size: 16px;
+    text-align: center;
+    margin-top: 30px;
+}
+
+.books-grid{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+
+}
+
+.book-card h3 {
+    font-size: 16px;
+    margin-top: 0;
+    margin-bottom: 5px;
+    color: #222;
+}
+
+.book-card p {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 15px;   
+}
+
+.return-btn{
+    background-color: #cc0000;
+    color: #fff;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 4px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.return-btn:hover {
+    background-color: #aa0000;
+}
