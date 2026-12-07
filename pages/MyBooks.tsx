@@ -46,6 +46,9 @@ export default function MyBooks(){
         }
     }
     
+     if (loading === true) {
+        return <div className="loading-text"> Loading my books..</div>
+     }
 
         return (
             <div className = "my-books-page">
