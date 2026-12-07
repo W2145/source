@@ -25,17 +25,44 @@
 .nav-link{
     color: #e2e8f0;
     text-decoration: none;
-    font-size: 16px;
-    margin-left: 28px;
-    padding-bottom: 5px;
-    border-bottom: 2px solid #60a5fa;
+    font-size: 15px;
+    font-weight: 500;
 }
 
 .nav-link:hover {
-    color: rgb(219, 100, 255);
+    
+    text-decoration: underline;
 }
 
+.login-link {
+    background-color: #2563eb;
+    color: #fff;
+    padding: 8px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+}
 
+.login-link:hover{
+    background-color: #1d4ed8;
+}
+
+.logout-btn {
+    background-color: #ef4444;
+    color: #fff;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.logout-btn:hover {
+    background-color: #dc2626;
+}
 
 
 .navbar-link:hover {

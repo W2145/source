@@ -25,7 +25,7 @@ export default function Navbar() {
                 Home
                 </Link>
 
-                {isLoggedIn && <Link to="/My-books"> My Books</Link>}
+                {isLoggedIn && <Link to="/My-books" className="nav-link"> My Books</Link>}
 
                 {!isLoggedIn ? (
                     <Link to="/login" className="login-link">

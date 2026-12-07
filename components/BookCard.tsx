@@ -27,15 +27,15 @@ export default function BookCard({ book }: BookCardProps) {
     <div className="book-card"> 
       <img src={book.coverImage} alt={book.title} className="book-image" />
 
-      <h1 className="book-title">Title: {book.title}</h1>
+      <div className="book-title">Title: {book.title}</div>
       <p className="book-description">Category: {book.category}</p>
-      <h2 className="book-author">Author: {book.author}</h2>
+      <div className="book-author">Author: {book.author}</div>
       <p>Published year: {book.publishedYear}</p>
       <p>Available: {book.isAvailable ? "Yes" : "No"}</p>
       <p>Borrowed by: {book.borrowedBy || "None"}</p>
 
       <button className="borrow-button" onClick={BorrowClick}>
-        <p> Borrow this book</p>
+         Borrow this book
       </button>
     </div>
   );
