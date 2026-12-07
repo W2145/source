@@ -31,7 +31,7 @@ export default function BookCard({ book }: BookCardProps) {
       <p className="book-description">Category: {book.category}</p>
       <h2 className="book-author">Author: {book.author}</h2>
       <p>Published year: {book.publishedYear}</p>
-      <p>Available?: {book.isAvailable ? "Yes" : "No"}</p>
+      <p>Available: {book.isAvailable ? "Yes" : "No"}</p>
       <p>Borrowed by: {book.borrowedBy || "None"}</p>
 
       <button className="borrow-button" onClick={BorrowClick}>

@@ -5,7 +5,7 @@ export default function Navbar() {
     return (
         <nav className='navbar'>
             <Link to="/" className= "navbar-brand">
-            CS Library
+            Student Library
             </Link>
 
             <div className='navbar-links'>
