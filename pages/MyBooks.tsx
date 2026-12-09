@@ -19,15 +19,23 @@ export default function MyBooks(){
         fetch ('/books.json')
             .then((response) => response.json())
             .then((data: Book[]) => {
-                const userBooks = data.filter((book) => book.borrowedBy === userEmail);
+                const jsonUserBooks = data.filter((book) => book.borrowedBy === userEmail);
 
-                if (userBooks.length === 0) {
-                    setBorrowedBooks(userBooks);
-                } else {
-                    setBorrowedBooks(data.slice(0, 2));
+                const saved = localStorage.getItem('borrowedBooks');
+                const localBorrowed: Book[] = saved ? JSON.parse (saved) : [];
+                const localUserBooks = localBorrowed.filter(
+                    (book) => !book.borrowedBy || book.borrowedBy === userEmail
+                );
+
+                const combined = [...jsonUserBooks];
+                for (const item of localUserBooks) {
+                    if(!combined.some((b) => b.id === item.id)){
+                        combined.push(item);
+                    }
                 }
-
+                setBorrowedBooks(combined);
                 setLoading(false);
+
             })
 
             .catch ((error) =>{
@@ -44,6 +52,24 @@ export default function MyBooks(){
             const updatedList = borrowedBooks.filter((book) => book.id !== bookId);
             setBorrowedBooks(updatedList);
         }
+
+        const saved = localStorage.getItem('borrowedBooks');
+        if(saved) {
+            const localBorrowed: Book[] = JSON.parse(saved);
+            const updatedLocal = localBorrowed.filter((book) => book.id== bookId);
+            localStorage.setItem('borrowedBooks', JSON.stringify(updatedLocal))
+
+
+
+
+        }
+
+
+
+
+
+
+
     }
     
      if (loading === true) {
